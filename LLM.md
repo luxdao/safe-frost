@@ -8,7 +8,7 @@
 
 - **Type**: rust
 - **Module**: N/A
-- **Repository**: github.com/luxfi/safe-frost
+- **Repository**: lux.network/safe-frost
 
 ## Directory Structure
 
@@ -51,7 +51,7 @@ cargo test
 ## Integration with Lux Ecosystem
 
 This package is part of the Lux blockchain ecosystem. See the main documentation at:
-- GitHub: https://github.com/luxfi
+- GitHub: https://github.com/luxdao
 - Docs: https://docs.lux.network
 
 ---
